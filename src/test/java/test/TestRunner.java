@@ -8,7 +8,7 @@ import io.cucumber.junit.CucumberOptions;
 @CucumberOptions(
     features = "src/test/resources",
     glue = {"test"},
-    dryRun = true,
+    dryRun = false,
     monochrome = true,
     plugin = {"pretty", "html:target/cucumber-report.html"}
 )
